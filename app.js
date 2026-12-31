@@ -2056,7 +2056,7 @@ function renderModoEntrega(){
       });
     }
   } else if(sel.value==="retiro"){
-    ex.innerHTML='<p style="font-size:12px;color:var(--g3);margin-bottom:12px">📍 Portete #3007 y Gallegos Lara, Guayaquil</p>';
+    ex.innerHTML='<p style="font-size:12px;color:var(--g3);margin-bottom:12px">📍 Av. Quito y Rosendo Avilés, Guayaquil</p>';
   } else {
     ex.innerHTML="";
   }
@@ -3336,7 +3336,7 @@ function generarProforma(pid){
         '<img src="img/logo.jpg" class="logo" alt="PyroShield">'+
         '<div>'+
           '<div class="company">PYROSHIELD</div>'+
-          '<div style="font-size:10px;color:#666">Portete #3007 y Gallegos Lara, Guayaquil</div>'+
+          '<div style="font-size:10px;color:#666">Av. Quito y Rosendo Avilés, Guayaquil</div>'+
           '<div style="font-size:10px;color:#666">RUC: 0992220835001</div>'+
         '</div>'+
       '</div>'+
@@ -3426,7 +3426,7 @@ function generarNotaEntrega(pid){
         '<img src="img/logo.jpg" class="logo" alt="PyroShield">'+
         '<div>'+
           '<div class="company">PYROSHIELD</div>'+
-          '<div style="font-size:10px;color:#666">Portete #3007 y Gallegos Lara, Guayaquil</div>'+
+          '<div style="font-size:10px;color:#666">Av. Quito y Rosendo Avilés, Guayaquil</div>'+
           '<div style="font-size:10px;color:#666">RUC: 0992220835001</div>'+
         '</div>'+
       '</div>'+
@@ -3454,7 +3454,7 @@ function generarNotaEntrega(pid){
         '<div><div class="firma-line"></div><div class="firma-box">Fecha de recepción</div></div>'+
       '</div>'+
     '</div>'+
-    '<div class="footer">PyroShield — Soluciones contra incendios · Portete #3007 y Gallegos Lara, Guayaquil</div>'+
+    '<div class="footer">PyroShield — Soluciones contra incendios · Av. Quito y Rosendo Avilés, Guayaquil</div>'+
     '<div style="margin-top:16px;text-align:center">'+
       '<button onclick="window.print()" style="padding:10px 24px;background:#1A1A1A;color:#fff;border:none;border-radius:8px;font-size:14px;cursor:pointer">🖨️ Imprimir / Guardar PDF</button>'+
     '</div>'+
